@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a Security Vulnerability (Private)
+    url: mailto:zelivonlabs@gmail.com?subject=%5BSECURITY%5D%20Zelivon%20Labs%20Vulnerability%20Report
+    about: Never open public issues for security vulnerabilities. Email Zelivon Labs directly.
+  - name: Official Studio Contact
+    url: mailto:zelivonlabs@gmail.com
+    about: Reach Zelivon Labs for general, academic, or partnership inquiries.

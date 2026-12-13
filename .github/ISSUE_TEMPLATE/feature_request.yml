@@ -1,0 +1,24 @@
+name: Feature Request
+description: Propose an improvement or new capability for a Zelivon Labs product.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Goal
+      description: What real-world constraint or user workflow does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the behavior, API, or UI change you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Cost, Security, or Performance Notes
+      description: Remember Zelivon Labs prioritizes zero-cost/low-bandwidth resilience and zero exposed secrets.
