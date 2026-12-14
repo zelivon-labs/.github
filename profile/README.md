@@ -29,7 +29,7 @@ Every product under Zelivon Labs originates from a single engineering thesis: **
 | :--- | :--- | :--- | :--- | :--- |
 | **Swasth AI** | Public Health & Clinical Triage | Trilingual (Odia, Hindi, English) voice & multimodal medical triage PWA with prescription OCR and 1-tap 108 SOS | `0ms` emergency safety breaker · `<3s` target latency · `₹0.04/consult` architecture · `141/141` tests passing | [Live App](https://swasth-ai.pages.dev) · [Repository](https://github.com/zelivon-labs/SWASTH-AI-) |
 | **TeamSpace** | Zero-Trust Collaboration | Real-time team chat, signed private drive, 6-state task lifecycle, leader attendance audits, AI studio & native Android APK | Column-hardened PostgreSQL RLS · Zero client secrets · Web Push (VAPID) + Android FCM | [Live App](https://teamspace204.working-ai.workers.dev) · [Repository](https://github.com/zelivon-labs/Team-Space) |
-| **Tiny-Brain 2.0** | Core AI & Edge Research | Deterministic-first hybrid AI combining a `6.05M`-param PyTorch Transformer, `21,429` Q&A pairs, code/math tools & 12-domain Edge RAG | `~352.7 MB` steady RAM footprint · Zero external paid API keys required for core operation | [Repository](https://github.com/zelivon-labs/Tiny-Brain) |
+| **Tiny Brain** | Core AI & Edge Research | Deterministic-first hybrid AI combining a `6.05M`-param PyTorch Transformer, `21,429` Q&A pairs, code/math tools & 12-domain Edge RAG | `~352.7 MB` steady RAM footprint · Zero external paid API keys required for core operation | [Live App](https://tiny-brain.working-ai.workers.dev) · [Repository](https://github.com/zelivon-labs/Tiny-Brain) |
 
 ---
 

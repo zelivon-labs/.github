@@ -46,11 +46,6 @@ jobs:
           failed=0
           check_url "Swasth AI" "https://swasth-ai.pages.dev" || failed=1
           check_url "TeamSpace" "https://teamspace204.working-ai.workers.dev" || failed=1
-
-          if [ -n "${TINY_BRAIN_URL:-}" ]; then
-            check_url "Tiny-Brain" "$TINY_BRAIN_URL" || failed=1
-          else
-            echo "| Tiny-Brain | _(not configured)_ | SKIPPED | - |" >> "$GITHUB_STEP_SUMMARY"
-          fi
+          check_url "Tiny Brain" "${TINY_BRAIN_URL:-https://tiny-brain.working-ai.workers.dev}" || failed=1
 
           exit "$failed"
