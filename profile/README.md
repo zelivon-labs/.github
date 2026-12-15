@@ -7,6 +7,7 @@
 **Independent AI & Edge Systems Engineering Studio**  
 *Founded & Solely Owned by [Asutosh Mishra](https://github.com/AsutoshMishra-Engineer)*
 
+[![Website](https://img.shields.io/badge/Website-zelivon--labs.pages.dev-2563eb?style=flat-square)](https://zelivon-labs.pages.dev)
 [![Contact](https://img.shields.io/badge/Contact-zelivonlabs%40gmail.com-0d9488?style=flat-square)](mailto:zelivonlabs@gmail.com)
 [![GitHub Org](https://img.shields.io/badge/GitHub-zelivon--labs-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zelivon-labs)
 

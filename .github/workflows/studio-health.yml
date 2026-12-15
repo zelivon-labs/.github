@@ -44,6 +44,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
           failed=0
+          check_url "Zelivon Labs Website" "https://zelivon-labs.pages.dev" || failed=1
           check_url "Swasth AI" "https://swasth-ai.pages.dev" || failed=1
           check_url "TeamSpace" "https://teamspace204.working-ai.workers.dev" || failed=1
           check_url "Tiny Brain" "${TINY_BRAIN_URL:-https://tiny-brain.working-ai.workers.dev}" || failed=1
